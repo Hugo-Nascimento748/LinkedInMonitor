@@ -25,3 +25,19 @@ O projeto foi estruturado seguindo princípios de separação de responsabilidad
 - .NET 8 SDK
 - Chave de API da [SerpApi](https://serpapi.com/)
 - Um Bot no Telegram (via @BotFather)
+
+### Configuração
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/Hugo-Nascimento748/LinkedInMonitor.git
+   ```
+2. Configure as chaves de acesso (User Secrets) dentro da pasta LinkedInMonitor.Worker:
+  ```bash
+  dotnet user-secrets set "Google:ApiKey" "SUA_CHAVE_SERPAPI"
+  dotnet user-secrets set "Telegram:Token" "TOKEN_DO_BOT"
+  dotnet user-secrets set "Telegram:ChatId" "SEU_CHAT_ID"
+  ```
+3. Execute a aplicação:
+  ```bash
+  dotnet run --project LinkedInMonitor.Worker
+  ```
