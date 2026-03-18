@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LinkedInMonitor.Application/LinkedInMonitor.Application.csproj" />
+  <Project Path="LinkedInMonitor.Domain/LinkedInMonitor.Domain.csproj" />
+  <Project Path="LinkedInMonitor.Infrastructure/LinkedInMonitor.Infrastructure.csproj" />
+  <Project Path="LinkedInMonitor.Worker/LinkedInMonitor.Worker.csproj" />
+</Solution>
